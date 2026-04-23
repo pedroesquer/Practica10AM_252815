@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "864789891437",
+    "firebase_url": "https://practica8-f8e10-default-rtdb.firebaseio.com",
+    "project_id": "practica8-f8e10",
+    "storage_bucket": "practica8-f8e10.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864789891437:android:dbff5f852e59f718cdf264",
+        "android_client_info": {
+          "package_name": "mx.edu.itson.practica10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6qIQi2m1ylCcRGcp6ysoEZOSCzbi7Ngg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864789891437:android:41fadfe78b62baa3cdf264",
+        "android_client_info": {
+          "package_name": "mx.edu.itson.practica11"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6qIQi2m1ylCcRGcp6ysoEZOSCzbi7Ngg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864789891437:android:c5fb8b3eda8789c8cdf264",
+        "android_client_info": {
+          "package_name": "mx.edu.itson.practica8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6qIQi2m1ylCcRGcp6ysoEZOSCzbi7Ngg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
